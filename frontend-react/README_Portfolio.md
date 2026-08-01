@@ -18,8 +18,8 @@ This webpage is developed using above tect stack.
       1. user_profile
       2. projects
    2. Lambda functions and do the deploy & testing in AWS portal
-      1. getProfiles - python code snippet
-      2. getProjects - python code snippet
+      1. getProfiles - [python code snippet](./aws_scripts/lambda_func_getProfiles.py)
+      2. getProjects - [python code snippet](./aws_scripts/lambda_func_getProjects.py)
    3. API Gateway
       1. getProfiles - API
          1. Resources - Under API, resources to be created
