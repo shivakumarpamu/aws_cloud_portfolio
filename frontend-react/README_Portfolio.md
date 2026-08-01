@@ -47,6 +47,7 @@ This webpage is developed using above tect stack.
     npm install -D tailwindcss
     npx tailwindcss
 - <strong>Project structure to be created as below </strong>
+```
 frontend-react/
 │
 ├── public/
@@ -78,8 +79,9 @@ frontend-react/
 │
 ├── package.json
 └── tailwind.config.js
-
+```
 - <strong>Project Structure for Admin login </strong>
+```
 src/
 │
 ├── admin/
@@ -96,5 +98,5 @@ src/
 │
 ├── services/
 │   └── api.js  (extend existing)
-
+```
 - Axios Router configured in <strong>api.js</strong> to consume the AWS endpoints.
