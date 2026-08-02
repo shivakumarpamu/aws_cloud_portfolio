@@ -1,0 +1,9 @@
+# CODEOWNERS file
+
+# Mandatory reviewers for main branch
+# All files in main must be reviewed by Alice and Bob
+main/* @shivakumarpamu
+
+# Mandatory reviewers for develop branch
+# All files in develop must be reviewed by Charlie
+develop/* @shivakumarpamu
